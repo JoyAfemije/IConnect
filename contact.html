@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artisan Hub - Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <a href="index.html" class="logo">iwork<span>Connect</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea placeholder="Your message"></textarea>
+        <button type="submit">SEND</button>
+      </form>
+    </section>
+    <section class="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p id="auth-warning">
+          Please <a href="login.html">login</a> or
+          <a href="signup.html">signup</a> to use the contact form.
+        </p>
+
+        <form id="contact-form" style="display: none">
+          <input type="text" placeholder="Your name" required />
+          <input type="email" placeholder="Your email" required />
+          <textarea placeholder="Your message"></textarea>
+          <button type="submit">SEND</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 ArtisanHub. All Rights Reserved.</p>
+    </footer>
+  </body>
+
+  <script src="script.js"></script>
+</html>
